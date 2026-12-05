@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Happy Birthday</title>
     <style>
         body {
@@ -16,25 +17,26 @@
             justify-content: center;
             min-height: 100px;        
         }
-    button {
-        background-color: #89b4fa;
-        color: #ffffff;
-        padding: 12px 24px;
-        border: none;
-        border-radius: 6px;
-        cursor: pointer;
-        font-family: cursive;
-        width: 150px;
-        height: 50px;
-        font-size: 18px;
-    }
+        .letter-link {
+            background-color: #89b4fa;
+            color: #1e1e2e;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-size: 18px;
+            text-decoration: none;
+        }
+        .letter-link:hover {
+            background-color: #b8d3ff;
+        }
+        .letter-link:focus-visible {
+            outline: 2px solid #89b4fa;
+            outline-offset: 4px;
+        }
     </style>
 </head>
 <body>
 
     <h1>Happy Birthday</h1>
-<a href="https://turbo-eureka-qv6446jgrxvgfxjvx-8000.app.github.dev/letter.html">
-    <button>Click me!</button>
-</a>
+    <a class="letter-link" href="/letter.html">Open the letter</a>
 </body>
 </html>
